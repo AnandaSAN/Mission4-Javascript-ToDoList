@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Todo List</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-section">
+        <div class="profile">
+          <h2>Ananda Salasa Artha Nugraha</h2>
+          <p>Fullstack Web Developer</p>
+          <p class="time" id="time"></p>
+        </div>
+        <div class="input-todo">
+          <div class="input-area">
+            <textarea id="todoText" placeholder="Enter your todo..."></textarea>
+            <input type="date" id="todoDate" />
+            <select id="priority">
+              <option value="low">Low Priority</option>
+              <option value="medium">Medium Priority</option>
+              <option value="high">High Priority</option>
+            </select>
+            <button onclick="addTodo()">Submit</button>
+            <button class="delete-all" onclick="deleteAll()">Delete All</button>
+          </div>
+        </div>
+      </div>
+      <div class="list-todo">
+        <div class="current">
+          <h2>ToDo List</h2>
+          <ul id="todoList"></ul>
+        </div>
+        <div class="done">
+          <h2>Done List</h2>
+          <ul id="doneList"></ul>
+        </div>
+        <div class="over-due">
+          <h2>Over Due List</h2>
+          <ul id="overDueList"></ul>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

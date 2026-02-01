@@ -1,0 +1,213 @@
+*,
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #153677, #4e085f);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+.left-section {
+  margin-left: auto;
+}
+.profile {
+  width: 100%;
+  max-width: 540px;
+  background: rgba(255, 255, 255, 0.85);
+  margin: 50px auto 20px;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+.profile h2 {
+  color: #002765;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+.profile p {
+  font-size: 16px;
+  line-height: 140%;
+}
+.input-todo {
+  width: 100%;
+  max-width: 540px;
+  background: rgba(255, 255, 255, 0.85);
+  margin: 10px auto 20px;
+  padding: 40px 30px;
+  border-radius: 10px;
+  height: auto;
+}
+.input-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+textarea,
+select,
+input[type="date"],
+button {
+  padding: 10px;
+}
+textarea {
+  background: rgba(255, 255, 255, 0.6);
+  resize: none;
+  height: 80px;
+  border: 1px solid #111;
+  border-radius: 5px;
+}
+select,
+input[type="date"] {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid #111;
+  border-radius: 5px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  background: #5c13aa;
+  color: #ccc;
+  font-weight: bold;
+}
+.delete-all {
+  background: #e63946;
+}
+button:hover {
+  background: #6b39a0;
+  color: #fff;
+}
+.delete-all:hover {
+  background: #c5303f;
+  color: #fff;
+}
+.list-todo {
+  width: 100%;
+  max-width: 840px;
+  margin: 50px auto 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+.current {
+  flex: 1;
+  height: fit-content;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid orange;
+}
+.done {
+  flex: 1;
+  height: fit-content;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid green;
+}
+.over-due {
+  flex: 1;
+  height: fit-content;
+  padding: 10px;
+  border-radius: 10px;
+  border: 2px solid red;
+}
+.list-todo h2 {
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 15px;
+  color: rgba(255, 255, 255, 0.85);
+  border-bottom: 1px solid #fff;
+}
+li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #fff;
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  border-radius: 5px 5px 0 0;
+  background: rgba(255, 255, 255, 0.3);
+}
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+.todo-description {
+  flex: 1;
+}
+.done-text {
+  text-decoration: line-through;
+  color: #fff;
+}
+.tugas {
+  font-weight: bold;
+  font-size: 18px;
+  color: #fff;
+}
+.tanggal {
+  font-size: 16px;
+  margin-top: 3px;
+  color: #fff;
+}
+.priority {
+  font-size: 16px;
+  margin-top: 3px;
+  font-weight: semi-bold;
+}
+.priority-low {
+  font-size: 16px;
+  margin-top: 3px;
+  font-weight: 600;
+  color: green;
+}
+.priority-medium {
+  font-size: 16px;
+  margin-top: 3px;
+  font-weight: 600;
+  color: orange;
+}
+.priority-high {
+  font-size: 16px;
+  margin-top: 3px;
+  font-weight: 600;
+  color: red;
+}
+.btn-delete {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 5px 10px;
+  font-size: 12px;
+  margin-right: 15px;
+}
+.btn-delete:hover {
+  background: #e63946;
+  border: none;
+}
+.late {
+  color: #ff0000;
+}
+
+@media screen and (max-width: 768px) {
+  .list-todo {
+    flex-direction: column;
+    padding: 10px 25px;
+    margin: 0;
+  }
+  .container {
+    flex-direction: column;
+  }
+  .left-section {
+    margin: auto;
+  }
+}
